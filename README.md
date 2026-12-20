@@ -77,8 +77,8 @@ int main()
 }
 ```
 # OUTPUT
+<img width="1557" height="1001" alt="image" src="https://github.com/user-attachments/assets/6433d817-2637-44d5-b739-fac449443ede" />
 
- <img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/ca215d5a-9e9d-4b75-821b-aa35bb948cc6" />
 
 
 # RESULT
@@ -143,7 +143,7 @@ printf("no error detected");
 }
 ``` 
 # OUTPUT:
-<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/df6b24b2-3d4e-424b-aacf-7c671d3ff601" />
+<img width="1528" height="1027" alt="image" src="https://github.com/user-attachments/assets/aa876ef3-7435-4e5e-bca8-d75b8d9a1286" />
 
 
 
